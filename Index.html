@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Vehicle Rental Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Vehicle Rental Management System</h1>
+
+<div class="card">
+
+<h2>Customer Management</h2>
+
+<input type="text" id="customerId" placeholder="Customer ID">
+<input type="text" id="customerName" placeholder="Customer Name">
+<input type="text" id="phone" placeholder="Phone">
+<input type="text" id="license" placeholder="License Number">
+
+<button onclick="addCustomer()">Insert Customer</button>
+
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Phone</th>
+<th>License</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody id="customerTable"></tbody>
+</table>
+
+</div>
+
+<div class="card">
+
+<h2>Vehicle Management</h2>
+
+<input type="text" id="vehicleId" placeholder="Vehicle ID">
+<input type="text" id="model" placeholder="Model">
+<input type="text" id="type" placeholder="Type">
+<input type="number" id="price" placeholder="Rental Price">
+<input type="text" id="status" placeholder="Status">
+
+<button onclick="addVehicle()">Insert Vehicle</button>
+
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Model</th>
+<th>Type</th>
+<th>Price</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody id="vehicleTable"></tbody>
+</table>
+
+</div>
+
+<div class="card">
+
+<h2>Stored Procedure Demo</h2>
+
+<button onclick="availableVehicles()">
+Count Available Vehicles
+</button>
+
+<p id="result"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
